@@ -1,0 +1,32 @@
+{
+  "title": "Rohlik Products Scraper Input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "sitemapUrl": {
+      "title": "Sitemap URL",
+      "description": "URL of the Rohlik products sitemap",
+      "type": "string",
+      "default": "https://www.rohlik.cz/sitemap_products.xml",
+      "editor": "textfield"
+    },
+    "maxProducts": {
+      "title": "Max Products to Scrape",
+      "description": "Maximum number of products to scrape (0 = unlimited, will scrape all ~26,000 products)",
+      "type": "integer",
+      "default": 5,
+      "minimum": 0
+    },
+    "proxyConfiguration": {
+      "title": "Proxy Configuration",
+      "description": "Proxy settings for the scraper. Residential proxies recommended to avoid rate limiting.",
+      "type": "object",
+      "default": {
+        "useApifyProxy": true,
+        "apifyProxyGroups": ["RESIDENTIAL"]
+      },
+      "editor": "proxy"
+    }
+  },
+  "required": ["sitemapUrl"]
+}

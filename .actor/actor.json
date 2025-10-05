@@ -1,0 +1,36 @@
+{
+  "actorSpecification": 1,
+  "name": "rohlik-products-scraper",
+  "title": "Rohlik Products Scraper (POC)",
+  "description": "Scrapes product information from Rohlik.cz sitemap - Proof of Concept",
+  "version": "1.0",
+  "meta": {
+    "templateId": "js-crawlee"
+  },
+  "input": "./input_schema.json",
+  "dockerfile": "./Dockerfile",
+  "readme": "./README.md",
+  "storages": {
+    "dataset": {
+      "actorSpecification": 1,
+      "title": "Rohlik Products",
+      "views": {
+        "overview": {
+          "title": "Overview",
+          "transformation": {
+            "fields": [
+              "title",
+              "price",
+              "availability",
+              "url"
+            ]
+          },
+          "display": {
+            "component": "table",
+            "properties": {}
+          }
+        }
+      }
+    }
+  }
+}
