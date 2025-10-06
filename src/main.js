@@ -40,9 +40,9 @@ const crawler = new CheerioCrawler({
     requestQueue,
     proxyConfiguration: proxyConfig,
     maxConcurrency: 1,
-    maxRequestsPerMinute: 12,
+    maxRequestsPerMinute: 10,
     minConcurrency: 1,
-    maxRequestRetries: 3,
+    maxRequestRetries: 10,
     requestHandlerTimeoutSecs: 60,
     
     preNavigationHooks: [

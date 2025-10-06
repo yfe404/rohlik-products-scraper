@@ -19,11 +19,10 @@
     },
     "proxyConfiguration": {
       "title": "Proxy Configuration",
-      "description": "Proxy settings for the scraper. Residential proxies recommended to avoid rate limiting.",
+      "description": "Proxy settings for the scraper. Not required with rate limit of 10 requests/minute.",
       "type": "object",
       "default": {
-        "useApifyProxy": true,
-        "apifyProxyGroups": ["RESIDENTIAL"]
+        "useApifyProxy": false
       },
       "editor": "proxy"
     }
